@@ -93,7 +93,7 @@ src/rl_agent.py          state encoder + Q-learning agent
 src/metrics.py           precision/recall/F1/FPR, confusion matrix, ROC AUC
 src/plots.py             figures
 results/results.json     every number used in the report
-PRESENTATION_GUIDE.md    how to present + likely viva questions
+
 ```
 
 ## 6. Design notes
