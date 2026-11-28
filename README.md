@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Based Network Intrusion Detection (CSE366 Mini Project)
 
 Detecting attacks in **CIC-IDS2017** network traffic using only CSE366 course methods, all written from scratch in NumPy:
@@ -100,3 +101,7 @@ PRESENTATION_GUIDE.md    how to present + likely viva questions
 * Destination Port / Protocol are **not** used as features: they exist in only one version of the dataset and let a model "cheat" (an attacker can change a port).
 * Exact duplicate flows are removed before splitting, otherwise the same flow appears in train and test.
 * Preprocessing, feature selection and all models are re-fitted inside every experiment, so no test information leaks.
+=======
+# AI-Based-Network-Intrusion-Detection
+An adaptive AI-based network intrusion detection system using machine learning and concept drift analysis to detect cyberattacks and evaluate performance under changing network traffic.
+>>>>>>> ed98b3d178379b96765df5633d9e284676e1be2f
